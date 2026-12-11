@@ -1,0 +1,21 @@
+# Local secrets and device data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*auth-key*
+*pairing*
+*.log
+# Build output and unsafe evidence
+*.bin
+*.zip
+archive/unsafe/
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
+.DS_Store
