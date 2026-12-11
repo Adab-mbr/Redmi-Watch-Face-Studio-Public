@@ -1,0 +1,3 @@
+# Security and responsible testing
+
+This private documentation repository contains no authentication secrets, raw device identifiers, original binaries or private logs. Do not commit keys, passwords, tokens, pairing material, private paths, or unreviewed build archives. Never publish the failed Lavender Modular BIN. Inspect source, dependencies and asset rights before release. Report security issues privately to the repository owner. No unsupported physical test, automatic rollback or reinstall is authorized. See docs/SAFETY-POLICY.md. The historical implementation does not prove reliable cleanup, storage safety or device-side completion.
