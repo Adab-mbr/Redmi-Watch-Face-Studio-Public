@@ -1,43 +1,14 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
+## 2026-12-11 — Documentation baseline
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+- Documented the historical direct macOS installer from the saved engineering audit.
+- Recorded protocol, authentication, binary validation, installation limitations and the critical Lavender Modular incident.
+- Repository is documentation-only; no source release or live device testing.
 
-## [Unreleased]
+## 2026-12-10 — Critical incident and policy
 
-### Added
+- Lavender Modular caused freezing, continuous vibration and restart on activation; recovered with Purple Blocks 12h preserved. Motor physically tested working after recovery.
+- Mandated fail-closed safety gates and separate authorization for physical experiments.
 
-- Add support for the new Redmi Watch 5 Lite.
-
-### Fixed
-
-- Corrected an issue with the binary validation process that could lead to unexpected behavior on certain watch models.
-
-## [1.0.0] - 2026-12-10
-
-### Added
-
-- Initial release of Redmi Watch Face Studio.
-- Support for transferring watch faces to Redmi Watch 5 Lite.
-- Research into the native macOS-to-Redmi Watch 5 Lite transfer protocol.
-- Binary research and validation tools.
-
-### Changed
-
-- Updated the Bluetooth protocol implementation to align with Xiaomi SPP V2 specifications.
-
-### Fixed
-
-- Resolved a critical bug in the authentication handshake that prevented pairing with some devices.
-- Fixed an issue with the BIN builder that caused corrupted watch face files.
-
-### Removed
-
-- Removed experimental support for older Redmi Watch models that are no longer actively maintained.
-
-### Security
-
-- Implemented stronger encryption for the data transfer channel using AES-CTR.
-- Added security checks for artifact hashing and preflight validation.
+Earlier observed builds: Tall Capsule Bold and Purple Blocks 12h reported working; original Ultra Orange activation failed, corrected version reported active. Exact build timestamps and artifact hashes unavailable.
