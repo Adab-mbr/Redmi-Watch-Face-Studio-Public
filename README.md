@@ -7,7 +7,7 @@ Native macOS-to-Redmi Watch 5 Lite watch-face transfer and binary research, deve
 ## Tested environment
 
 | Component | Observed implementation |
-| --- | --- |
+|---|---|
 | Device | Redmi Watch 5 Lite |
 | Firmware | 5.2.154 |
 | Host | macOS |
@@ -19,8 +19,6 @@ Native macOS-to-Redmi Watch 5 Lite watch-face transfer and binary research, deve
 | Artifact | Xiaomi watch-face BIN |
 
 ## Backend at a glance
-
-Loading
 
 ```mermaid
 flowchart TD
@@ -37,15 +35,15 @@ The client uses the normal watch-face download channel, not firmware-update comm
 
 ## Documentation
 
-*   [Architecture](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/ARCHITECTURE.md)
-*   [Bluetooth protocol](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/BLUETOOTH-PROTOCOL.md)
-*   [Authentication](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/AUTHENTICATION.md)
-*   [BIN format and validation](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/BIN-FORMAT.md)
-*   [Installation workflow](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/INSTALLATION-WORKFLOW.md)
-*   [Safety policy](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/SAFETY-POLICY.md)
-*   [Compatibility and limitations](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/COMPATIBILITY.md)
-*   [Critical incident: Lavender Modular](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/docs/incidents/IR-2026-12-10.md)
-*   [Security](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/SECURITY.md) and [changelog](/Adab-mbr/Redmi-Watch-Face-Studio-Public/blob/main/CHANGELOG.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Bluetooth protocol](docs/BLUETOOTH-PROTOCOL.md)
+- [Authentication](docs/AUTHENTICATION.md)
+- [BIN format and validation](docs/BIN-FORMAT.md)
+- [Installation workflow](docs/INSTALLATION-WORKFLOW.md)
+- [Safety policy](docs/SAFETY-POLICY.md)
+- [Compatibility and limitations](docs/COMPATIBILITY.md)
+- [Critical incident: Lavender Modular](docs/incidents/IR-2026-12-10.md)
+- [Security](SECURITY.md) and [changelog](CHANGELOG.md)
 
 ## Results and release status
 
@@ -55,4 +53,4 @@ This repository is initially documentation-only, derived from the saved 10 Decem
 
 ## Acknowledgments and licensing
 
-The protocol work was informed by Gadgetbridge and other public protocol research. See [https://gadgetbridge.org/](https://gadgetbridge.org/) for the upstream project. Exact upstream source provenance, dependency licenses and asset rights require review before distributing code or binaries. No project license is assigned yet. Xiaomi and Redmi are trademarks of their respective owners. This project is not affiliated with or endorsed by Xiaomi.
+The protocol work was informed by Gadgetbridge and other public protocol research. See https://gadgetbridge.org/ for the upstream project. Exact upstream source provenance, dependency licenses and asset rights require review before distributing code or binaries. No project license is assigned yet. Xiaomi and Redmi are trademarks of their respective owners. This project is not affiliated with or endorsed by Xiaomi.
